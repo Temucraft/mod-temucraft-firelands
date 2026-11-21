@@ -1,5 +1,7 @@
 # mod-temucraft-firelands
 
+> **This module has moved into [mod-temucraft-instances](https://github.com/Temucraft/mod-temucraft-instances).** This repository is kept read-only for its history. Don't install both: use mod-temucraft-instances.
+
 Firelands (raid): Beth'tilac, Lord Rhyolith, Alysrazor, Shannox, Baleroc, Majordomo Staghelm and Ragnaros, with the trash.
 
 The scripts are the Cataclysm (4.3.4) scripts of the Cataclysm Preservation Project's TrinityCore fork for Firelands, ported to AzerothCore 3.3.5a. The ported files keep
